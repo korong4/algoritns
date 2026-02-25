@@ -10,9 +10,14 @@
     <div id="array"> </div>
 
     <div id="botoes">
-        <input type="text"
-            option >
-        <input id="valor" placeholder="digite o tamanho do vetor">
+        <label for="escolha" style="color: white;">algoritmo a a ser usado</label>
+        <select name="algoritmos" id="selecao">
+            <option value="Bsort">Buble Sort</option>
+            <option value="Coutingsort">Couting sort</option>
+        </select>
+
+
+        <input type="number" min="2" id="valor" placeholder="digite o tamanho do vetor">
         <button id="start"> Ordenar </button>
         <button id="reset"> Gerar Array </button>
     </div>
